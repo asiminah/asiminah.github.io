@@ -52,8 +52,8 @@ This class meets twice a week for lecture and once a week for recitation. Toward
 
 |                 |      |               |
 | :----           | :--: |  :----:       | 
-| **Section L01** | | Monday, December 14, 2026 at 9:30AM-11:30AM in Room TBD | 
-| **Section L02** | | Wednesday, December 16, 2026 at 1:30PM-3:30PM in Room TBD | 
+| **Section L01** | | Monday, December 14, 2026 at 9:30AM-11:30AM in Room LL502 | 
+| **Section L02** | | Wednesday, December 16, 2026 at 1:30PM-3:30PM in Room LL502 | 
 
 <!--
 | **Section L01** | | Monday, December 15, 2025 at 9:30AM-11:30AM in LL510 |
