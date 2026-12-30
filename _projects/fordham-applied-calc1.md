@@ -15,12 +15,12 @@ Note: This is a 3-credit course that meets for 150 minutes per week and does not
 
 **Textbook:** James Stewart and Daniel K. Clegg's "Brief Applied Calculus", 1st edition.
 
-**Class:** Tuesday’s and Friday’s at 1:00-2:15PM in LL508.
+**Class:** Wednesday’s and Friday’s at 10:00-11:15AM in TBD.
 
 **Lecture Instructor:** Dr. Asimina Hamakiotes
 * Contact: [ahamakiotes@fordham.edu](mailto:ahamakiotes@fordham.edu)
 * Office: LL817F
-* Office Hours: Friday's at 10:55AM-12:55PM in LL817F
+* Office Hours: Wednesday's at 11:15AM-12:45PM in LL817F
 
 
 **Math Help Room:** Additional help (outside of the lecturer and recitation leader's office hours) can be found in the Math Help Room without making an appointment. The Math Help Room is staffed by math professors and undergraduate tutors during some time blocks between 9:00AM and 5:00PM from Monday's through Friday's. The Math Help Room is located in LL810 or LL812, depending on the time. The schedule for the Math Help Room can be found [here](https://docs.google.com/spreadsheets/d/1wsv5_7K1RqCxhUKb1pK7cAbDEN3-wKskBAVeQ6CLcCs/edit?gid=98745945#gid=98745945). 
@@ -32,13 +32,13 @@ This class meets twice a week for lecture. Towards the bottom of this page, I ha
 
 **Attendance:** In the beginning of every class attendance will be taken. It is important to attend all classes since each class in this course will build off of the previous one. More than four unexcused absences (in lectures and recitations combined) will result in a significant lowering of your grade. If you know in advance that you will not be able to attend class or that you will arrive late, then email the instructor in advance. Excused absence requests should only be submitted in cases where a student will miss a required in-class activity.
 
-**Homework:** For homework, we will use the online platform called MathMatize, which the math department provides for students at no cost. Each homework will be on the sections covered that week and is due on Monday's at 11:59PM. The homeworks will be light and are just meant to make sure you are understanding the material we are going over in class and to help you prepare for the quiz. All late homeworks will recieve a 0. 
+**Homework:** For homework, we will use the online platform called MathMatize, which the math department provides for students at no cost. Each homework will be on the sections covered that week and is due on Tuesday's at 11:59PM. The homeworks will be light and are just meant to make sure you are understanding the material we are going over in class and to help you prepare for the quiz. All late homeworks will recieve a 0. 
 
-**Quizzes:** There will be weekly quizzes in the beginning of every Tuesday class. Each quiz will be on the previous weeks material, so each quiz will be on material that was covered in the last homework. Each quiz will consist of two problems and will take place in the first 10 minutes of class on Tuesday. Quizzes will be graded out of 10 points. There will be no make-up quizzes. 
+**Quizzes:** There will be weekly quizzes in the beginning of every Wednesday class. Each quiz will be on the previous weeks material, so each quiz will be on material that was covered in the last homework. Each quiz will consist of two problems and will take place in the first 10 minutes of class on Wednesday. Quizzes will be graded out of 10 points. There will be no make-up quizzes. 
 
-**Midterms:** There will be two midterms. Midterm 1 is on Fri. 10/9 and Midterm 2 is on Fri. 11/20. We will have review sessions in class on Tuesday the week of the exam. There will be no make-up exams unless there are extenuating circumstances.
+**Midterms:** There will be two midterms. Midterm 1 is on Fri. TBD and Midterm 2 is on Fri. TBD. We will have review sessions in class on Wednesday the week of the exam. There will be no make-up exams unless there are extenuating circumstances.
 
-**Final exam:** The final exam will be cumulative and during finals week. The final exam for this class is on **Friday, December 11, 2026 at 1:30PM-3:30PM in Room LL508**. No make-ups will be given unless for a reason approved by the Dean of Students.
+**Final exam:** The final exam will be cumulative and during finals week. The final exam for this class is on **Day, May X, 2027 at TIME in Room TBD**. No make-ups will be given unless for a reason approved by the Dean of Students.
 
 
 **Grading:** The course grade will be composed of homework, quizzes, two midterms, and a final exam. The breakdown will be as follows: 
