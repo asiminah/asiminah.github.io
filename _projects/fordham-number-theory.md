@@ -15,7 +15,11 @@ Note: Four-credit courses that meet for 150 minutes per week require three addit
 
 **Prerequisite:** MATH 2001 (Discrete Mathematics).
 
-**Textbook:** TBD.
+**Textbook:** There is no one single book that I will use as a textbook, but I will use the following books as references and will share their pdf files on Blackboard:
+* David Burton, "Elementary Number Theory", 6th or 7th edition
+* George Andrews, "Number Theory"
+* Harold Stark, "An Introduction to Number Theory"
+* Ramin Takloo-Bighash, "A Pythogorean Introduction to Number Theory"
 
 **Class:** Tuesday’s and Friday's at 11:30AM-12:45PM in TBD.
 
@@ -66,36 +70,36 @@ This class meets twice a week for lecture and once a week for recitation. Toward
 
 ### Class schedule
 
-| Date  |      | Chapter |      | Topic                                                                   | 
+| Date  |      | Reference |      | Topic                                                                   | 
 | :---: | :--: | :---:   | :--: | :---                                                                    | 
-| 1/19  |      |  1      |      |  Introduction to Linux  |  
-| 1/22  |      |  2      |      | Introduction to Python   | 
-| 1/26  |      |  3      |      |  Flow control  | 
-| 1/29  |      |  4      |      |  Containers                                  |   
-| 2/2   |      |  5      |      |  Functions and classes                     | 
-| 2/5   |      |  5      |      |  Functions and classes         |  
-| 2/9   |      |  6      |      |  Complexity                 |    
-| 2/12  |      |  6      |      |  Complexity                    | 
+| 1/19  |      |        |      |  Proof by induction, binomial theorem |  
+| 1/22  |      |        |      |  Division algorithm, Euclidean algorithm, and gcd   | 
+| 1/26  |      |       |      |  The Diophantine equation $ax+by=c$  | 
+| 1/29  |      |        |      |  The fundamental theorem of arithmetic, the prime number theorem (statement only)  |   
+| 2/2   |      |       |      |  Congruences, binary and decimal representations                     | 
+| 2/5   |      |        |      |  Linear congruence equation $ax \equiv b \bmod n$         |  
+| 2/9   |      |        |      |  Chinese remainder theorem                |    
+| 2/12  |      |        |      |  Fermat's little theorem, Wilson's theorem                    | 
 | 2/16  |      |         |      |  Classes follow a Monday schedule          |  
-| 2/19  |      |  7      |      |  Vectors         | 
-| 2/23  |      |  8      |      |  Projection                     | 
-| 2/26  |      |         |      |  **Midterm**                                        |  
-| 3/2   |      |  9      |      |  Matrices        |   
-| 3/5   |      |  9      |      |  Matrices                                  |   
-| 3/9  |      |  10     |      |  Row reduction              |     
-| 3/12  |      |  10     |      |  Row reduction              |     
-| 3/16  |      |  10     |      |  Row reduction     | 
-| 3/30  |      |  12     |      |  Transpose                                |  
-| 4/2   |      |  12     |      |  Transpose            |
-| 4/6   |      |  12     |      |  Transpose            |
-| 4/9   |      |  13     |      |  Least squares                  |
-| 4/13  |      |  14     |      |  Sparse matrices                        |
-| 4/16  |      |  14     |      |  Sparse matrices                              |
-| 4/20  |      |  15     |      |  Gradient descent                           |
-| 4/23  |      |  15     |      |  Gradient descent                |
-| 4/27  |      |         |      |  Final project                                         |
-| 4/30  |      |         |      |  Final project                      |
-| 5/4   |      |         |      |  Final project                      |
+| 2/19  |      |        |      |  Arithmetical functions $\sigma(n), \tau(n), \eta(n)$         | 
+| 2/23  |      |        |      |  Euler's $\varphi$-function, Euler's theorem                     | 
+| 2/26  |      |         |      |  Mobius inversion                                        |  
+| 3/2   |      |        |      |  **Midterm 1**       |   
+| 3/5   |      |        |      |  Order of an integer mod $n$ (and discuss ideas for projects)                                  |   
+| 3/9   |      |       |      |  Primitive roots, every prime-power has a primitive root              |     
+| 3/12  |      |       |      |  Legendre symbol $(a/p)$, Euler's criterion for $(-1/p)$ (and finalize teams/projects)         |     
+| 3/16  |      |       |      |  Gauss's quadratic reciprocity (statement only)     | 
+| 3/30  |      |       |      |  Pythagorean triplets: integral solutions of $x^2 + y^2 = z^2$                                |  
+| 4/2   |      |       |      |  Statement of Fermat's last theorem, Fermat's method of descent for $x^4 + y^4 = z^4$           |
+| 4/6   |      |       |      |  Sums of two squares          |
+| 4/9   |      |       |      |  Lagrange's theorem on sums of four squares                |
+| 4/13  |      |       |      |  Continued fractions                       |
+| 4/16  |      |       |      |  Pell's equation $x^2 - dy^2 = 1$                            |
+| 4/20  |      |       |      |  Review                            |
+| 4/23  |      |       |      |  **Midterm 2**            |
+| 4/27  |      |         |      |  Analytic number theory: Riemann's $\zeta$-function and Dirichlet's $L$-functions                                        |
+| 4/30  |      |         |      |  Transcendental number theory: transcendence of $e$ and $\pi$                    |
+| 5/4   |      |         |      |  Algebraic number theory: Gaussian integers $\mathbb{Z}[i]$                     |
 
 (Spring Recess is March 18-24, 2027 and Easter Recess is March 25-29, 2027.)
 
