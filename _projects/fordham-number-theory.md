@@ -11,8 +11,6 @@ category: Fordham
 
 **Course description:** Topics include divisibility and related concepts, congruencies, quadratic residues, number theoretic functions, additive number theory, some Diophantine equations. 
 
-Note: Four-credit courses that meet for 150 minutes per week require three additional hours of class preparation per week on the part of the student in lieu of an additional hour of formal instruction.
-
 **Prerequisite:** MATH 2001 (Discrete Mathematics).
 
 **Textbook:** There is no one single book that I will use as a textbook, but I will use the following books as references and will share their pdf files on Blackboard:
@@ -23,14 +21,10 @@ Note: Four-credit courses that meet for 150 minutes per week require three addit
 
 **Class:** Tuesday’s and Friday's at 11:30AM-12:45PM in TBD.
 
-**Recitations:**
-
 **Lecture Instructor:** Dr. Asimina Hamakiotes
 * Contact: [ahamakiotes@fordham.edu](mailto:ahamakiotes@fordham.edu)
 * Office: LL817F
 * Office Hours: Wednesday's at 11:15AM-12:45PM in LL817F
-
-**Recitation Instructor:** TBD
 
 **Math Help Room:** Additional help (outside of the lecturer and recitation leader's office hours) can be found in the Math Help Room without making an appointment. The Math Help Room is staffed by math professors and undergraduate tutors during some time blocks between 9:00AM and 5:00PM from Monday's through Friday's. The Math Help Room is located in LL810 or LL812, depending on the time. The schedule for the Math Help Room can be found [here](https://docs.google.com/spreadsheets/d/1wsv5_7K1RqCxhUKb1pK7cAbDEN3-wKskBAVeQ6CLcCs/edit?gid=98745945#gid=98745945). 
 
@@ -38,13 +32,13 @@ Note: Four-credit courses that meet for 150 minutes per week require three addit
 
 ### Class structure
 
-This class meets twice a week for lecture and once a week for recitation. Towards the bottom of this page, I have posted the tentative class schedule for the semester. I have written out which sections and topics of the textbook I plan to cover each class. 
+This class meets twice a week for lecture. Towards the bottom of this page, I have posted the tentative class schedule for the semester. I have written out which sections and topics of the textbook I plan to cover each class. 
 
-**Participation and Attendance:** You are expected to attend and fully participate in every class. This includes being called on to answer questions, ask questions, and discuss examples, and more. In the beginning of every class attendance will be taken. It is important to attend all classes since each class in this course will build off of the previous one. More than three unexcused absences will result in a significant lowering of your grade. If you know in advance that you will not be able to attend class or that you will arrive late, then email the instructor in advance. 
+**Attendance:** In the beginning of every class attendance will be taken. It is important to attend all classes since each class in this course will build off of the previous one. More than four unexcused absences (in lectures and recitations combined) will result in a significant lowering of your grade. If you know in advance that you will not be able to attend class or that you will arrive late, then email the instructor in advance. Excused absence requests should only be submitted in cases where a student will miss a required in-class activity.
 
 **Homework:** The exercises in the textbook will be the homework's for this course. Homework will be submitted on dropbox (more information will be provided on blackboard about how to submit homework, etc.). Homework is due on Sunday's at 11:59PM. All late homeworks will recieve a 0. 
 
-**Midterm:** There will be one midterm. Midterm 1 is on Wednesday 2/25/2026 in class. There will be no make-up exams unless.
+**Midterm:** There will be two midterms. Midterm 1 is on Tues. 3/2 and Midterm 2 is on Fri. 4/23. There will be no make-up exams unless there are extenuating circumstances.
 
 **Final Project:** The final project will be cummulative and during the last week of classes (more information about the final project will be posted on blackboard). No make-ups will be given unless for a reason approved by the Dean of Students.
 
