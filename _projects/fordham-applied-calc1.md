@@ -91,7 +91,7 @@ This class meets twice a week for lecture. Towards the bottom of this page, I ha
 | 4/30  |      | 6.1      |      |  Areas between curves                  |
 | 5/5   |      |          |      |  Final Review                           |
 
-(Spring Recess is March 18-29, 2027.)
+(Spring Recess is March 18-24, 2027 and Easter Recess is March 25-29, 2027.)
 
 **Academic Integrity Statement:** This course expects all students to act in accordance with the [Academic Integrity Policy](https://www.fordham.edu/resources/policies/academic-integrity-policy/) at Fordham University. Because questions of intellectual property are important to the field of this course, we will discuss academic honesty as a topic and not just a policy. If you have questions about academic integrity or intellectual property, you should consult with your instructor. Academic integrity violations involving the use of AI on assignments will be automatically given 0's.
 
