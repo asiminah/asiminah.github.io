@@ -99,7 +99,7 @@ ninja.data = [{
               window.location.href = "/projects/fellowships/";
             },},{id: "projects-math-1203-applied-calculus-i",
           title: 'MATH 1203 Applied Calculus I',
-          description: "This is the Fall 2026 class webpage for Sections L01 of MATH 1203 Applied Calculus I at Fordham.",
+          description: "This is the Spring 2027 class webpage for Section L01 of MATH 1203 Applied Calculus I at Fordham. (This was also the Fall 2026 class webpage for my section of MATH 1203.)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/fordham-applied-calc1/";
             },},{id: "projects-math-1206-calculus-i",
