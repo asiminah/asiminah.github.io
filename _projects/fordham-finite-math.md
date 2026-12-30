@@ -5,6 +5,7 @@ description: This is the Spring 2027 class webpage for MATH 1100 Finite Mathemat
 img: 
 importance: 1
 category: Fordham
+nav: false
 ---
 
 ## Welcome to MATH 1100: Finite Mathematics! 
