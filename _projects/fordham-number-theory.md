@@ -24,7 +24,7 @@ Note: Four-credit courses that meet for 150 minutes per week require three addit
 **Lecture Instructor:** Dr. Asimina Hamakiotes
 * Contact: [ahamakiotes@fordham.edu](mailto:ahamakiotes@fordham.edu)
 * Office: LL817F
-* Office Hours: TBD in LL817F
+* Office Hours: Wednesday's at 11:15AM-12:45PM in LL817F
 
 **Recitation Instructor:** TBD
 
@@ -68,37 +68,36 @@ This class meets twice a week for lecture and once a week for recitation. Toward
 
 | Date  |      | Chapter |      | Topic                                                                   | 
 | :---: | :--: | :---:   | :--: | :---                                                                    | 
-| 1/12  |      |  1      |      |  Introduction to Linux  |  
-| 1/14  |      |  2      |      | Introduction to Python   | 
-| 1/21  |      |  3      |      |  Flow control  | 
-| 1/26  |      |  4      |      |  Containers                                  |   
-| 1/28  |      |  4      |      |  Containers        |
+| 1/19  |      |  1      |      |  Introduction to Linux  |  
+| 1/22  |      |  2      |      | Introduction to Python   | 
+| 1/26  |      |  3      |      |  Flow control  | 
+| 1/29  |      |  4      |      |  Containers                                  |   
 | 2/2   |      |  5      |      |  Functions and classes                     | 
-| 2/4   |      |  5      |      |  Functions and classes         |  
+| 2/5   |      |  5      |      |  Functions and classes         |  
 | 2/9   |      |  6      |      |  Complexity                 |    
-| 2/11  |      |  6      |      |  Complexity                    | 
-| 2/17  |      |  7      |      |  Vectors           |  
-| 2/18  |      |  7      |      |  Vectors         | 
+| 2/12  |      |  6      |      |  Complexity                    | 
+| 2/16  |      |         |      |  Classes follow a Monday schedule          |  
+| 2/19  |      |  7      |      |  Vectors         | 
 | 2/23  |      |  8      |      |  Projection                     | 
-| 2/25  |      |         |      |  **Midterm**                                        |  
+| 2/26  |      |         |      |  **Midterm**                                        |  
 | 3/2   |      |  9      |      |  Matrices        |   
-| 3/4   |      |  9      |      |  Matrices                                  |   
-| 3/16  |      |  10     |      |  Row reduction              |     
-| 3/18  |      |  10     |      |  Row reduction     | 
-| 3/23  |      |  11     |      |  Invertibility            |     
-| 3/25  |      |  11     |      |  Invertibility                | 
+| 3/5   |      |  9      |      |  Matrices                                  |   
+| 3/9  |      |  10     |      |  Row reduction              |     
+| 3/12  |      |  10     |      |  Row reduction              |     
+| 3/16  |      |  10     |      |  Row reduction     | 
 | 3/30  |      |  12     |      |  Transpose                                |  
-| 4/1   |      |  12     |      |  Transpose            |
-| 4/8   |      |  13     |      |  Least squares                  |
+| 4/2   |      |  12     |      |  Transpose            |
+| 4/6   |      |  12     |      |  Transpose            |
+| 4/9   |      |  13     |      |  Least squares                  |
 | 4/13  |      |  14     |      |  Sparse matrices                        |
-| 4/15  |      |  14     |      |  Sparse matrices                              |
+| 4/16  |      |  14     |      |  Sparse matrices                              |
 | 4/20  |      |  15     |      |  Gradient descent                           |
-| 4/22  |      |  15     |      |  Gradient descent                |
+| 4/23  |      |  15     |      |  Gradient descent                |
 | 4/27  |      |         |      |  Final project                                         |
-| 4/29  |      |         |      |  Final project                      |
+| 4/30  |      |         |      |  Final project                      |
+| 5/4   |      |         |      |  Final project                      |
 
-
-(Spring Recess is March 9-15, 2026 and Easter Recess is April 2-6, 2026.)
+(Spring Recess is March 18-24, 2027 and Easter Recess is March 25-29, 2027.)
 
 **Academic Integrity Statement:** This course expects all students to act in accordance with the [Academic Integrity Policy](https://www.fordham.edu/resources/policies/academic-integrity-policy/) at Fordham University. Because questions of intellectual property are important to the field of this course, we will discuss academic honesty as a topic and not just a policy. If you have questions about academic integrity or intellectual property, you should consult with your instructor. 
 
