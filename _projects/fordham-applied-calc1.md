@@ -36,7 +36,7 @@ This class meets twice a week for lecture. Towards the bottom of this page, I ha
 
 **Quizzes:** There will be weekly quizzes in the beginning of every Wednesday class. Each quiz will be on the previous weeks material, so each quiz will be on material that was covered in the last homework. Each quiz will consist of two problems and will take place in the first 10 minutes of class on Wednesday. Quizzes will be graded out of 10 points. There will be no make-up quizzes. 
 
-**Midterms:** There will be two midterms. Midterm 1 is on Fri. TBD and Midterm 2 is on Fri. TBD. We will have review sessions in class on Wednesday the week of the exam. There will be no make-up exams unless there are extenuating circumstances.
+**Midterms:** There will be two midterms. Midterm 1 is on Fri. 3/5 and Midterm 2 is on Fri. 4/23. We will have review sessions in class on Wednesday the week of the exam. There will be no make-up exams unless there are extenuating circumstances.
 
 **Final exam:** The final exam will be cumulative and during finals week. The final exam for this class is on **Day, May X, 2027 at TIME in Room TBD**. No make-ups will be given unless for a reason approved by the Dean of Students.
 
@@ -73,9 +73,9 @@ This class meets twice a week for lecture. Towards the bottom of this page, I ha
 | 2/17  |      | 3.4      |      |  Chain rule             |  
 | 2/19  |      | 3.5      |      |  Implicit differentiation and logarithms            | 
 | 2/24  |      | 3.6      |      |  Exponential growth and decay                               |   
-| 2/26  |      |          |      |  Exam Review                      | 
-| 3/3   |      |          |      |  **Midterm 1**                                        |  
-| 3/5   |      | 4.1      |      |  Related rates              |   
+| 2/26  |      | 4.1      |      |  Related Rates                      | 
+| 3/3   |      |          |      |  Exam Review                                       |  
+| 3/5   |      |          |      |  **Midterm 1**                |   
 | 3/10  |      | 4.2      |      |  Maximum and minimum values     |   
 | 3/12  |      | 4.3      |      |  Derivatives and shapes of curves           |  
 | 3/17  |      | 4.4      |      |  Asymptotes                |  
@@ -83,14 +83,13 @@ This class meets twice a week for lecture. Towards the bottom of this page, I ha
 | 4/2   |      | 4.5      |      |  Curve sketching                               |  
 | 4/7   |      | 4.6      |      |  Optimization            | 
 | 4/9   |      | 5.1      |      |  Cost, area, and the definite integral                  |
-| 4/14  |      | 5.2      |      |  The fundamental theorem of calculus                        |
-| 4/16  |      | 5.3.     |      |  The net change theorem and average value                |
+| 4/14  |      | 5.2, 5.3 |      |  The fundamental theorem of calculus, net change theorem and average value                       |
+| 4/16  |      | 5.4      |      |  Substitution rule                 |
 | 4/21  |      |          |      |  Exam Review                               |
-| 4/23 |      |          |      |  **Midterm 2**                           |
-| 4/28 |      | 5.4      |      |  Substitution rule                 |
-| 4/30 |      | 5.5      |      |  Integration by parts                   |
-| 5/5  |       | 6.1      |      |  Areas between curves                  |
-| 12/4  |      |          |      |  Final Review                           |
+| 4/23  |      |          |      |  **Midterm 2**                           |
+| 4/28  |      | 5.5      |      |  Integration by parts                   |
+| 4/30  |      | 6.1      |      |  Areas between curves                  |
+| 5/5   |      |          |      |  Final Review                           |
 
 (Spring Recess is March 18-29, 2027.)
 
