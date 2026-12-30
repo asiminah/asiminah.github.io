@@ -1,7 +1,7 @@
 ---
 layout: page
 title: MATH 1203 Applied Calculus I
-description: This is the Fall 2026 class webpage for Sections L01 of MATH 1203 Applied Calculus I at Fordham. 
+description: This is the Spring 2027 class webpage for Section L01 of MATH 1203 Applied Calculus I at Fordham. (This was also the Fall 2026 class webpage for my section of MATH 1203.)
 img: 
 importance: 2
 category: Fordham
